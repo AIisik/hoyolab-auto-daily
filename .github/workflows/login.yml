@@ -9,7 +9,7 @@ permissions: {}
 
 jobs:
   check-in:
-    runs-on: ubuntu-latest
+    runs-on: [self-hosted, coolify]
     permissions:
       contents: read
     steps:
